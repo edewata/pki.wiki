@@ -1,0 +1,12 @@
+= Configuration =
+
+To configure the ACME responder with another ACME responder as a backend:
+
+----
+<backend>
+    <class>org.dogtagpki.acme.backend.ProxyBackend</class>
+    <parameters>
+        <param name="url">https://acme.demo.dogtagpki.org</param>
+    </parameters>
+</backend>
+----
