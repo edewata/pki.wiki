@@ -2,7 +2,7 @@
 
 == Installing ACME Responder ==
 
-* link:Installing-Standalone-ACME-Responder-in-Tomcat[Installing Standalone ACME Responder]
+* link:Installing-Standalone-ACME-Responder[Installing Standalone ACME Responder]
 
 == Configuring ACME Database ==
 
