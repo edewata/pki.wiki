@@ -1,8 +1,15 @@
 = ACME Responder =
 
-* Configuring ACME Database
-** link:Configuring-ACME-with-Mongo-Database[Configuring ACME with Mongo Database]
-** link:Configuring-ACME-with-Cassandra-Database[Configuring ACME with Cassandra Database]
-* Configuring ACME Issuer
-** link:Configuring-ACME-with-OpenSSL-Issuer[Configuring ACME with OpenSSL Issuer]
-** link:Configuring-ACME-with-Proxy-Issuer[Configuring ACME with Proxy Issuer]
+== Installing ACME Responder ==
+
+* link:Installing-Standalone-ACME-Responder-in-Tomcat[Installing Standalone ACME Responder]
+
+== Configuring ACME Database ==
+
+* link:Configuring-ACME-with-Mongo-Database[Configuring ACME with Mongo Database]
+* link:Configuring-ACME-with-Cassandra-Database[Configuring ACME with Cassandra Database]
+
+== Configuring ACME Issuer ==
+
+* link:Configuring-ACME-with-OpenSSL-Issuer[Configuring ACME with OpenSSL Issuer]
+* link:Configuring-ACME-with-Proxy-Issuer[Configuring ACME with Proxy Issuer]
