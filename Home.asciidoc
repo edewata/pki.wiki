@@ -1,9 +1,5 @@
 = ACME Responder =
 
-== Installing ACME Responder ==
-
-* link:Installing-Standalone-ACME-Responder[Installing Standalone ACME Responder]
-
 == Configuring ACME Database ==
 
 * link:Configuring-ACME-with-Mongo-Database[Configuring ACME with Mongo Database]
