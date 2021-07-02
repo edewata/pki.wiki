@@ -264,3 +264,7 @@ Subordinate CA certificate will have the following extension:
             Name: Microsoft Enrollment Cert Type Extension
             Data: "SubCA"
 ----
+
+= See Also =
+
+* link:https://www.geotrust.com/resources/root-certificates/[GeoTrust Root Certificates]
